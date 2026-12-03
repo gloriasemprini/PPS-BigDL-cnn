@@ -1,0 +1,24 @@
+# Artefatti di compilazione e cache sbt
+target/
+/.sbt-boot/
+/.sbt-global/
+/.ivy2/
+/.coursier-cache/
+/.local-home/
+/project/.boot/
+
+# Configurazione generata dagli strumenti Scala
+.bloop/
+.bsp/
+.metals/
+/project/**/metals.sbt
+
+# Cache dei notebook e di Spark
+.ipynb_checkpoints/
+/notebooks/data/
+/notebooks/spark-local/
+
+# Log e artefatti della pipeline
+/logs/
+/output/
+/dataset/
